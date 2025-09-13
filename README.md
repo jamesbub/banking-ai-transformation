@@ -136,15 +136,3 @@ The implementation ensures compliance with:
 3. Commit your changes
 4. Push to the branch
 5. Create a Pull Request
-
-## License
-
-This project is licensed under the Apache License 2.0 - see the LICENSE file for details.
-
-## Support
-
-For support and questions:
-
-- Email: banking-ai-support@ibm.com
-- Documentation: https://ibm.com/banking-ai-docs
-- Issues: https://github.com/ibm/banking-ai-transformation/issues
