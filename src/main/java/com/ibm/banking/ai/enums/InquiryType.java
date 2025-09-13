@@ -1,0 +1,11 @@
+package com.ibm.banking.ai.enums;
+
+public enum InquiryType {
+    ACCOUNT_INQUIRY,
+    LOAN_APPLICATION,
+    CREDIT_CARD_INQUIRY,
+    INVESTMENT_ADVICE,
+    TRANSACTION_DISPUTE,
+    GENERAL_SUPPORT,
+    TECHNICAL_SUPPORT
+}
